@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OZNARO — Canlı AI Yüz & Stil Testi</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #101010; color: #F5F5F5;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 20px; max-width: 480px; margin: 0 auto;
+    }
+    h1 { color: #D4AF37; font-size: 20px; letter-spacing: 3px; text-align: center; margin-bottom: 6px; }
+    .sub { color: #B8B8C0; font-size: 13px; text-align: center; margin-bottom: 20px; }
+    .card {
+      background: #202020; border: 1px solid rgba(212, 175, 55, 0.35);
+      border-radius: 16px; padding: 16px; margin-bottom: 16px;
+    }
+    input[type="file"] { width: 100%; color: #F5F5F5; margin-bottom: 12px; }
+    select, button {
+      width: 100%; padding: 14px; border-radius: 12px; font-size: 15px; font-weight: 700;
+      border: none; margin-top: 8px;
+    }
+    select { background: #2A2A2A; color: #F5F5F5; }
+    button { background: #D4AF37; color: #101010; cursor: pointer; }
+    button:disabled { opacity: 0.5; }
+    img#preview { width: 100%; max-height: 260px; object-fit: contain; border-radius: 12px; display: none; margin-bottom: 10px; }
+    pre {
+      background: #141414; padding: 12px; border-radius: 12px; overflow-x: auto;
+      font-size: 12px; color: #4CAF50; white-space: pre-wrap; word-break: break-word;
+    }
+    .status { font-size: 13px; color: #FFB74D; margin-top: 10px; text-align: center; }
+  </style>
+</head>
+<body>
+  <h1>O Z N A R O • AI TEST</h1>
+  <div class="sub">Doğrudan canlı Gemini Vision AI sunucusunu test et (giriş gerektirmez)</div>
+
+  <div class="card">
+    <img id="preview" alt="Önizleme" />
+    <input type="file" id="photo" accept="image/*" />
+    <select id="archetype">
+      <option value="modern_gentleman">Modern Gentleman</option>
+      <option value="classic">Classic</option>
+      <option value="natural">Natural</option>
+      <option value="soft_glam">Soft Glam</option>
+      <option value="rugged_beard">Rugged Beard</option>
+      <option value="elegant">Elegant</option>
+    </select>
+    <button id="runBtn">Canlı AI Analizini Başlat</button>
+    <div id="status" class="status"></div>
+  </div>
+
+  <div class="card" id="resultCard" style="display:none;">
+    <pre id="output"></pre>
+  </div>
+
+  <script>
+    const photoInput = document.getElementById('photo');
+    const preview = document.getElementById('preview');
+    const runBtn = document.getElementById('runBtn');
+    const statusEl = document.getElementById('status');
+    const resultCard = document.getElementById('resultCard');
+    const output = document.getElementById('output');
+
+    let base64Image = null;
+
+    photoInput.addEventListener('change', () => {
+      const file = photoInput.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        preview.src = reader.result;
+        preview.style.display = 'block';
+        base64Image = reader.result.split(',')[1];
+      };
+      reader.readAsDataURL(file);
+    });
+
+    runBtn.addEventListener('click', async () => {
+      if (!base64Image) {
+        statusEl.textContent = 'Önce bir fotoğraf seç.';
+        return;
+      }
+      runBtn.disabled = true;
+      statusEl.textContent = 'Canlı Gemini Vision AI analiz ediyor (sunucu uyuyorsa 15-25 sn sürebilir)...';
+      resultCard.style.display = 'none';
+      try {
+        const res = await fetch('https://oznaro-ai.onrender.com/v1/face-studio/analyze', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            image_base64: base64Image,
+            archetype: document.getElementById('archetype').value,
+            lang: 'tr'
+          })
+        });
+        const data = await res.json();
+        statusEl.textContent = res.ok ? 'Analiz tamamlandı!' : ('Sunucu yanıtı: HTTP ' + res.status);
+        output.textContent = JSON.stringify(data, null, 2);
+        resultCard.style.display = 'block';
+      } catch (err) {
+        statusEl.textContent = 'Bağlantı hatası: ' + err.message;
+      } finally {
+        runBtn.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
