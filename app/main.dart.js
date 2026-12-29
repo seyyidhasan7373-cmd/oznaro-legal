@@ -135890,7 +135890,7 @@ $0(){var s=0,r=A.q(t.H),q=this,p,o
 var $async$$0=A.m(function(a,b){if(a===1)return A.n(b,r)
 for(;;)switch(s){case 0:p=q.a
 o=$.bq()
-p="\ud83d\udcc5 OZNARO Randevum\n"+("Salon: "+p.d+"\n")+("Hizmet: "+p.z+" ("+o.b.bH(p.Q)+")\n")+("Tarih: "+o.hT(p.f)+" \u2022 "+p.r+"\n")+("\xc7al\u0131\u015fan: "+p.at+"\n")
+p="\ud83d\udcc5 OZNARO Randevu\n"+("Salon: "+p.d+"\n")+("Hizmet: "+p.z+" ("+o.b.bH(p.Q)+")\n")+("Tarih: "+o.hT(p.f)+" \u2022 "+p.r+"\n")+("\xc7al\u0131\u015fan: "+p.at+"\n")
 s=2
 return A.h(A.fH(new A.ff(B.c.S(p.charCodeAt(0)==0?p:p))),$async$$0)
 case 2:p=q.b
@@ -139990,8 +139990,8 @@ return r==null?new A.aH(Date.now(),0,!1):r}try{s=a.yo()
 if(s instanceof A.aH)return s}catch(q){}return new A.aH(Date.now(),0,!1)},
 a0Y(){var s="Merkez",r="G\xfczellik Salonu",q=new A.aH(Date.now(),0,!1)
 return A.a([A.mI("",s,!0,B.B,0,B.fw,1,s,"",q,"Klasik ve modern erkek sa\xe7 kesimi ve sakal bak\u0131m\u0131.","","business_1",!1,37.8875,"",41.1322,"Gold Berber","%15 indirim","","","",250,4.8,"Erkek Berberi",0,B.nl,B.ih,B.bW,B.aag,B.dP),A.mI("",s,!0,B.B,0,B.jp,1,s,"",q,"Kesim, renklendirme, ombre, balayage ve sa\xe7 bak\u0131m\u0131.","","business_2",!1,37.8824,"",41.1428,"Modern Kuaf\xf6r","Sa\xe7 bak\u0131m\u0131nda indirim","","","",350,4.6,"Kad\u0131n Kuaf\xf6r\xfc",0,B.nl,B.ih,B.bW,B.ab_,B.dP),A.mI("",s,!0,B.B,0,B.dD,1,s,"",q,"Cilt bak\u0131m\u0131, makyaj ve profesyonel ki\u015fisel bak\u0131m.","","business_3",!1,37.878,"",41.129,r,"\xd6zel f\u0131rsat","","","",400,4.9,r,0,B.nl,B.ih,B.bW,B.aen,B.dP)],t.sq)},
-a6n(){var s,r,q=this,p="demo_customer",o="Deniz Y\u0131lmaz",n="demo_business",m="isletme@randevum.app",l="business_1",k="Gold Berber",j="Batman / Merkez",i=-5184e9,h=-6912e8,g=-2592e8,f=new A.aH(Date.now(),0,!1)
-B.b.t(q.y,A.a([new A.ik(p,"musteri@randevum.app",o,B.dz,"05551234567","",120,B.ac9,!0,!1,!0,f.ed(-3456e9)),new A.ik(n,m,"Ahmet Kaya",B.bU,"05559876543",l,0,B.B,!0,!1,!0,f.ed(i)),new A.ik("demo_admin","admin@oznaro.app","OZNARO Y\xf6netici",B.bh,"05000000000","",0,B.B,!0,!1,!0,f.ed(-7776e9))],t.u6))
+a6n(){var s,r,q=this,p="demo_customer",o="Deniz Y\u0131lmaz",n="demo_business",m="isletme@oznaro.app",l="business_1",k="Gold Berber",j="Batman / Merkez",i=-5184e9,h=-6912e8,g=-2592e8,f=new A.aH(Date.now(),0,!1)
+B.b.t(q.y,A.a([new A.ik(p,"musteri@oznaro.app",o,B.dz,"05551234567","",120,B.ac9,!0,!1,!0,f.ed(-3456e9)),new A.ik(n,m,"Ahmet Kaya",B.bU,"05559876543",l,0,B.B,!0,!1,!0,f.ed(i)),new A.ik("demo_admin","admin@oznaro.app","OZNARO Y\xf6netici",B.bh,"05000000000","",0,B.B,!0,!1,!0,f.ed(-7776e9))],t.u6))
 s=A.a([A.mI("","G\xfcltepe Mah. Demokrasi Blv. No:42",!0,B.B,185,B.fw,1,j,"",f.ed(i),"Klasik ve modern erkek sa\xe7 kesimi, s\u0131cak havlu sakal bak\u0131m\u0131 ve \xf6zel stil dan\u0131\u015fmanl\u0131\u011f\u0131.","",l,!0,37.8875,"",41.1322,k,"%15 indirim",m,n,"05551112233",250,4.8,"Erkek Berberi",24,B.adA,B.adP,B.bW,B.Bw,B.dP)],t.sq)
 r=q.a0Y()
 B.b.t(s,A.dG(r,1,null,A.x(r).c))
