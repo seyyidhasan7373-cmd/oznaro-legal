@@ -38,6 +38,23 @@
     h1 { margin: 8px 0; font-size: clamp(24px, 5vw, 38px); letter-spacing: -0.5px; }
     header p { color: var(--muted); max-width: 650px; margin: 0 auto; line-height: 1.5; font-size: 14.5px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 28px 0 14px;
+      font-size: 15px;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      font-weight: 800;
+    }
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: rgba(212, 175, 55, 0.28);
+    }
     .card {
       background: var(--panel);
       border: 1px solid var(--line);
@@ -84,16 +101,46 @@
 <body>
   <div class="wrap">
     <header>
-      <div class="badge">OZNARO • BASKI PAKETİ</div>
+      <div class="badge">OZNARO • EN + TR PRINT PACK</div>
       <h1>Baskıya Hazır Berber & Kuaför Ayna QR Kartları</h1>
-      <p>300 DPI matbaa kalitesinde, gerçek ve çalışan QR kodlu (doğrudan OZNARO uygulamasına gider) koyu obsidyen ve açık fildişi tasarımlar. Kırtasiyeye veya matbaaya PDF dosyasını verip hemen bastırabilirsin.</p>
+      <p>300 DPI matbaa kalitesinde, gerçek ve çalışan QR kodlu (doğrudan OZNARO uygulamasına gider) Global İngilizce ve Türkçe koyu obsidyen & açık fildişi tasarımlar. Kırtasiyeye veya matbaaya PDF dosyasını verip hemen bastırabilirsin.</p>
     </header>
 
+    <div class="section-title">Global English Print Pack (300 DPI — Dark Obsidian &amp; Light Ivory)</div>
+    <section class="grid">
+      <article class="card">
+        <img class="preview" src="preview_dark_en.jpg" alt="OZNARO Dark Obsidian Mirror QR Card (English)" />
+        <div>
+          <h2>Dark Obsidian &amp; Gold (Barbershop / Men)</h2>
+          <div class="meta">For luxury black-and-gold salon mirrors, station stickers, and acrylic tabletop stands.</div>
+        </div>
+        <div class="btns">
+          <a class="btn btn-gold" href="oznaro_mirror_qr_A4_4up_dark_en.pdf" download>Download A4 4-Up Cut-Line PDF (Sticker)</a>
+          <a class="btn btn-ghost" href="oznaro_mirror_qr_A5_dark_en.pdf" download>Download Single A5 Stand PDF (300 DPI)</a>
+          <a class="btn btn-ghost" href="oznaro_mirror_qr_A5_dark_en.png" download>Download Single A5 PNG (1748×2480 px)</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <img class="preview" src="preview_light_en.jpg" alt="OZNARO Light Ivory Mirror QR Card (English)" />
+        <div>
+          <h2>Light Ivory &amp; Bronze (Salon / Spa)</h2>
+          <div class="meta">For hair salons, beauty studios, and ink-saving office/station printers.</div>
+        </div>
+        <div class="btns">
+          <a class="btn btn-gold" href="oznaro_mirror_qr_A4_4up_light_en.pdf" download>Download A4 4-Up Cut-Line PDF (Sticker)</a>
+          <a class="btn btn-ghost" href="oznaro_mirror_qr_A5_light_en.pdf" download>Download Single A5 Stand PDF (300 DPI)</a>
+          <a class="btn btn-ghost" href="oznaro_mirror_qr_A5_light_en.png" download>Download Single A5 PNG (1748×2480 px)</a>
+        </div>
+      </article>
+    </section>
+
+    <div class="section-title">Türkçe Baskı Paketi (300 DPI — Koyu Obsidyen &amp; Açık Fildişi)</div>
     <section class="grid">
       <article class="card">
         <img class="preview" src="preview_koyu.jpg" alt="OZNARO Koyu Obsidyen Ayna QR Kartı" />
         <div>
-          <h2>Koyu Obsidyen & Altın (Berber / Erkek)</h2>
+          <h2>Koyu Obsidyen &amp; Altın (Berber / Erkek)</h2>
           <div class="meta">Lüks siyah-altın salon aynaları ve masaüstü pleksi standlar için.</div>
         </div>
         <div class="btns">
@@ -106,7 +153,7 @@
       <article class="card">
         <img class="preview" src="preview_acik.jpg" alt="OZNARO Açık Fildişi Ayna QR Kartı" />
         <div>
-          <h2>Açık Fildişi & Bronz (Kuaför / Spa)</h2>
+          <h2>Açık Fildişi &amp; Bronz (Kuaför / Spa)</h2>
           <div class="meta">Kadın kuaförleri, güzellik salonları ve mürekkep tasarruflu ofis yazıcıları için.</div>
         </div>
         <div class="btns">
@@ -120,13 +167,13 @@
     <section class="tips">
       <h3>Kırtasiye / Matbaa Baskı Tarifi (Tanesi ~3–5 TL)</h3>
       <ul>
-        <li><strong>Ayna köşesine yapıştırmak için:</strong> <em>A4 4’lü PDF</em> dosyasını <strong>yapışkanlı mat folyo sticker</strong> üzerine <strong>gerçek boyutta (%100 ölçek)</strong> bastırıp kesim çizgilerinden kesin. (1 A4 sayfadan 4 adet A6 kart çıkar!)</li>
+        <li><strong>Ayna köşesine yapıştırmak için:</strong> <em>A4 4’lü / 4-Up PDF</em> dosyasını <strong>yapışkanlı mat folyo sticker</strong> üzerine <strong>gerçek boyutta (%100 ölçek)</strong> bastırıp kesim çizgilerinden kesin. (1 A4 sayfadan 4 adet A6 kart çıkar!)</li>
         <li><strong>Koltuk / resepsiyon standı için:</strong> <em>Tekli A5 PDF</em> dosyasını <strong>300 gr mat kuşe karton</strong> üzerine bastırıp şeffaf A5 pleksi standa koyun.</li>
         <li><strong>Nereye gider?</strong> QR kodu okutan müşteri doğrudan canlı OZNARO uygulamasına (<code>seyyidhasan7373-cmd.github.io/oznaro-legal/app/</code>) yönlenir.</li>
       </ul>
     </section>
 
-    <a class="back" href="../viral-pack-2026/">← 5 Hazır Viral Video Paketine Dön</a>
+    <a class="back" href="../viral-pack-2026/">← 9 Hazır Viral Video Paketine Dön (5 EN + 4 TR)</a>
   </div>
 </body>
 </html>
