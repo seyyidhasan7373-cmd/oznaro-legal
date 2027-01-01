@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>OZNARO — KVKK Aydınlatma Metni</title>
+  <title>OZNARO — KVKK Aydınlatma Metni (6698 s.K. m.10 &amp; m.9)</title>
   <style>
     :root { --bg: #101010; --panel: #202020; --gold: #d4af37; --text: #f5f5f5; --muted: #b5b5b5; --border: #333; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
@@ -21,54 +21,67 @@
 <body>
   <main>
     <h1>OZNARO — KVKK Aydınlatma Metni</h1>
-    <div class="meta">Güncelleme: 29 Aralık 2026 • Paket Kimliği: com.oznaro.app</div>
+    <div class="meta">Sürüm: 2027.01.01 • Paket Kimliği: com.oznaro.app • Uygulama içi metinle birebir uyumlu</div>
 
     <div class="box warn">
-      <strong>Veri Minimizasyonu İlkesi:</strong> OZNARO müşterilerden telefon numarası veya SMS doğrulaması toplamaz.
-      Hesap doğrulaması ve yeni cihaz güvenliği yalnızca kayıtlı e-posta adresi üzerinden sağlanır.
+      <strong>Erken Erişim &amp; Kurumsal Künye Notu:</strong> OZNARO erken erişim aşamasındadır. Ticari şirket kurulumu,
+      BTK Yer Sağlayıcı kaydı ve ücretli tahsilat aktivasyonu öncesinde ticaret unvanı, MERSİS, açık adres ve KEP bilgileri bu alana eklenecektir.
     </div>
 
-    <h2>1. Platform ve İletişim</h2>
-    <p>
-      İşbu aydınlatma metni, 6698 sayılı KVKK’nın 10. maddesi uyarınca <strong>OZNARO Ekibi</strong> (“OZNARO”) tarafından
-      müşteriler, işletme yetkilileri ve ziyaretçilerin kişisel verilerinin işlenmesine ilişkin bilgi vermek amacıyla hazırlanmıştır.
-    </p>
+    <h2>1. Veri Sorumlusu ve 5651 Yer Sağlayıcı İletişim Künyesi</h2>
+    <div class="box">
+      <strong>Platform / Veri Sorumlusu:</strong> OZNARO (Erken Erişim — <code>com.oznaro.app</code>)<br />
+      <strong>KVKK &amp; 5651 / 5846 Uyar-Kaldır E-posta:</strong> <a href="mailto:oznaro.destek@gmail.com">oznaro.destek@gmail.com</a><br />
+      <strong>Uygulama İçi Bildirim:</strong> Profil / Menü &rarr; <em>Bildir &rarr; Telif / Hukuka Aykırı İçerik</em><br />
+      <strong>Ticaret Unvanı / MERSİS / KEP / BTK Yer Sağlayıcı No:</strong> Şirketleşme sürecinde güncellenecektir.
+    </div>
 
-    <h2>2. İşlenen Kişisel Veriler ve Amaçları</h2>
+    <h2>2. İşlenen Kişisel Veriler</h2>
     <ul>
-      <li><strong>Kimlik ve İletişim Verileri:</strong> Hesap oluşturma, randevu yönetimi, işletme doğrulama ve bildirim gönderimi (ad, e-posta).</li>
-      <li><strong>Randevu ve Hizmet Verileri:</strong> Seçilen hizmet, tarih/saat, aile üyesi takma adı (ebeveyn onayıyla).</li>
-      <li><strong>Şikâyet ve Kanıt Fotoğrafları:</strong> 2 aşamalı uyuşmazlık incelemesi ve platform güvenliği (yalnızca kullanıcı isteğe bağlı yüklerse).</li>
-      <li><strong>Konum Bilgisi:</strong> Yakındaki salonları haritada göstermek için (yalnızca kullanıcı izin verdiğinde).</li>
+      <li><strong>Kimlik ve Hesap Verileri:</strong> Ad-soyad, e-posta adresi, hesap rolü (Müşteri / İşletme). Müşterilerden telefon numarası veya SMS doğrulaması toplanmaz; işletmeler isteğe bağlı salon iletişim telefonu ekleyebilir.</li>
+      <li><strong>Cihaz ve Oturum Güvenliği Verileri:</strong> Yetkisiz cihaz girişlerini tespit etmek amacıyla cihaz güvenlik kimliği (<code>trustedDeviceIds</code>, <code>lastLoginDeviceId</code>) ve oturum zaman damgaları.</li>
+      <li><strong>Randevu, Sipariş ve Fatura Verileri:</strong> Seçilen hizmet, tarih/saat, aile üyesi takma adı/yaşı (ebeveyn hesabıyla), mağaza siparişi, teslimat adresi ve fatura talep edilirse <strong>Vergi / TC Kimlik No</strong>.</li>
+      <li><strong>Konum Bilgisi (İsteğe Bağlı):</strong> Yakındaki salonları haritada göstermek için anlık GPS koordinatı (yalnızca kullanıcı izin verdiğinde).</li>
+      <li><strong>Kullanıcı İçerikleri ve AI Fotoğrafları:</strong> Yorumlar, mesajlar, isteğe bağlı şikâyet kanıt fotoğrafları ve AI Stil Stüdyosu önizleme fotoğrafları.</li>
     </ul>
 
-    <h2>3. Yapay Zekâ (AI Stüdyo) ve Yüz Fotoğrafları Hakkında Özel Bilgilendirme</h2>
-    <div class="box">
-      <ul>
-        <li>Google MediaPipe tabanlı yüz şekli, cilt alt tonu, saç ve makyaj önizlemesi <strong>cihazınızın içinde</strong> çalıştırılır.</li>
-        <li>Fotoğraflarınız <strong>kimlik tespiti, biyometrik profil oluşturma, duygu/hassas özellik tahmini veya izinsiz model eğitimi</strong> için kullanılmaz.</li>
-        <li>Sunucu tabanlı AI analizlerinde aktarım öncesi kullanıcıdan açık rıza alınır ve fotoğraflar yalnızca işlem süresince güvenli şekilde işlenir.</li>
-      </ul>
-    </div>
+    <h2>3. İşleme Amaçları ve Hukuki Sebepler (KVKK m.5)</h2>
+    <ul>
+      <li><strong>Sözleşmenin Kurulması ve İfası (m.5/2-c):</strong> Üyelik, randevu oluşturma/takibi, mağaza siparişi ve işletme-müşteri iletişimi.</li>
+      <li><strong>Hukuki Yükümlülük (m.5/2-ç):</strong> Vergi/fatura kayıtları, 5651 sayılı Kanun kapsamındaki yer sağlayıcı ve trafik kayıt yükümlülükleri.</li>
+      <li><strong>Meşru Menfaat (m.5/2-f):</strong> Hesap güvenliği, sahte/spam hesap ve bot koruması, uyuşmazlık çözümü.</li>
+      <li><strong>Açık Rıza (m.5/1):</strong> Anlık konum erişimi, sunucu tabanlı AI fotoğraf işlemi ve (ileride açılırsa) 6563 sayılı Kanun kapsamında isteğe bağlı ticari elektronik iletiler. Onaysız ticari e-posta veya SMS gönderilmez.</li>
+    </ul>
 
-    <h2>4. Çocukların Kişisel Verileri</h2>
+    <h2>4. Veri Paylaşımı ve Yurt Dışına Aktarım (KVKK m.9)</h2>
     <p>
-      Çocuk kuaförü ve aile randevusu özellikleri yalnızca <strong>ebeveyn / yasal veli hesabı</strong> üzerinden yönetilir.
-      Çocuklara ait fotoğraflar izinsiz paylaşılmaz ve çocuklar doğrudan ticari baskıya maruz bırakılmaz.
+      Verileriniz reklam amacıyla üçüncü taraflara satılmaz. Yalnızca randevu/siparişin ifası için ilgili salon/işletmeyle ve kanunen yetkili kamu kurumlarıyla paylaşılır.
+      Teknik altyapı gereği aşağıdaki yurt dışı servis sağlayıcılara sınırlı aktarım gerçekleşir:
+    </p>
+    <ul>
+      <li><strong>Google Firebase / Google Cloud (ABD / AB <code>europe-west2</code>):</strong> Kimlik doğrulama, Cloud Firestore, Firebase Storage, barındırma (IP adresi, hesap, randevu ve yüklenen görseller).</li>
+      <li><strong>Render (<code>oznaro-ai.onrender.com</code>):</strong> Yalnızca kullanıcı açıkça başlattığında AI yüz/usta/asistan analizi (IP, ilgili metin/görsel; kalıcı depolanmaz).</li>
+      <li><strong>OpenStreetMap (<code>tile.openstreetmap.org</code>):</strong> Harita karolarının yüklenmesi (IP, görüntülenen harita koordinatı).</li>
+      <li><strong>jsDelivr CDN &amp; Google Cloud Storage:</strong> Web cihaz içi MediaPipe kütüphanesi ve model dosyaları (yalnızca IP/tarayıcı bilgisi; kullanıcının fotoğrafı cihazdan çıkmaz).</li>
+    </ul>
+    <p>
+      Yurt dışına veri aktarımları 6698 sayılı KVKK'nın 9. maddesi uyarınca standart sözleşmeler, arızi aktarım halleri veya ilgili işlemlerde açık rıza dayanağıyla gerçekleştirilir.
     </p>
 
-    <h2>5. KVKK Madde 11 Kapsamındaki Haklarınız</h2>
-    <p>
-      Verilerinizin işlenip işlenmediğini öğrenme, düzeltme, silme, itiraz etme ve zarar giderimi talep etme haklarınızı
-      uygulama içindeki <strong>“Hesabımı Kalıcı Sil (KVKK)”</strong> butonundan veya aşağıdaki destek adresinden kullanabilirsiniz.
-    </p>
+    <h2>5. Saklama Süreleri ve İmha</h2>
+    <ul>
+      <li><strong>Hesap, profil ve favori verileri:</strong> Hesap aktif olduğu sürece; <em>"Hesabımı Kalıcı Sil (KVKK)"</em> talebinde derhal silinir.</li>
+      <li><strong>Fatura ve ticari sipariş kayıtları:</strong> VUK ve TTK gereği 10 yıl.</li>
+      <li><strong>5651 Erişim / Trafik Kayıtları:</strong> Mevzuat gereği en fazla 2 yıl.</li>
+      <li><strong>AI Stil Fotoğrafları:</strong> Cihaz içi önizleme sunucuya gönderilmez; sunucu tabanlı işlemde kalıcı saklanmaz.</li>
+    </ul>
 
-    <div class="box">
-      <strong>İletişim:</strong><br />
-      Ekip: OZNARO Ekibi<br />
-      E-posta: <a href="mailto:oznaro.destek@gmail.com">oznaro.destek@gmail.com</a><br />
-      Not: Ticari şirket kurulumu sonrası kurumsal unvan ve adres bilgileri bu alanda güncellenecektir.
-    </div>
+    <h2>6. KVKK Madde 11 Kapsamındaki Haklarınız</h2>
+    <p>
+      Verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme, silme/yok etme, aktarıldığı üçüncü kişilere bildirilmesini isteme,
+      itiraz etme ve zarar giderimi talep etme haklarınızı uygulama içindeki <strong>“Hesabımı Kalıcı Sil (KVKK)”</strong> butonundan veya
+      <a href="mailto:oznaro.destek@gmail.com">oznaro.destek@gmail.com</a> adresinden kullanabilirsiniz.
+    </p>
 
     <p><a href="gizlilik-politikasi.html">Gizlilik Politikası</a> • <a href="kullanim-sartlari.html">Kullanım Şartları</a> • <a href="iade-politikasi.html">İade Politikası</a> • <a href="hesap-silme.html">Hesap Silme</a></p>
   </main>
